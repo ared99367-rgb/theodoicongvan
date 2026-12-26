@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#10263c"><title>SmartOffice · Lucky Sun</title><meta name="description" content="Quản lý hồ sơ công việc, thời hạn và KPI cá nhân."><link rel="stylesheet" href="styles.css?v=16"></head>
+<body><div class="shell">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="brand-mark" data-icon="brand"></div><div><b>SmartOffice<span>.</span></b><small>LUCKY SUN WORKSPACE</small></div></div>
+  <div class="workspace"><div class="workspace-avatar">VH</div><div><b>Võ Duy Hoàn</b><span>Không gian cá nhân</span></div></div>
+  <nav id="nav" aria-label="Điều hướng chính"></nav>
+  <div class="side-footer"><div class="ai-availability"><span class="small-dot"></span><div><b>AI theo yêu cầu</b><small>Chưa kết nối AI</small></div></div><button class="nav-item" id="themeToggle"><span data-icon="moon"></span><span>Giao diện tối</span></button><div class="version">SMARTOFFICE <span>V1.0 · BẢN THỬ</span></div></div>
+</aside>
+<div class="main">
+<header class="topbar"><div class="breadcrumbs"><button class="icon-btn menu-btn" id="menuBtn" aria-label="Mở menu" data-icon="menu"></button><span class="crumb-root">Không gian làm việc</span><span class="crumb-sep">/</span><b id="crumb">Tổng quan</b></div><div class="top-actions"><button class="search-trigger" id="globalSearch"><span data-icon="search"></span><span>Tìm hồ sơ...</span><kbd>/</kbd></button><button class="icon-btn notification" id="bellBtn" aria-label="Thông báo thời hạn"><span data-icon="bell"></span><span id="bellDot" class="bell-dot"></span></button><span class="top-divider"></span><button class="avatar" id="profileBtn" title="Cài đặt">VH</button></div></header>
+<main id="main"></main><footer class="footnote"><span>SmartOffice · Công việc trong tầm tay</span><span><i class="green-dot"></i> Dữ liệu thử lưu trên trình duyệt này</span></footer>
+</div></div>
+<div id="modalRoot"></div><div id="toast" role="status" aria-live="polite"></div><input type="file" id="filePicker" multiple accept=".pdf,.docx,.webp,.png,.jpg,.jpeg,.txt" hidden>
+<script src="motion.js?v=6"></script><script src="kpi.js?v=16"></script><script src="app.js?v=16"></script><script src="scan.js?v=16"></script></body></html>
